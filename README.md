@@ -1,6 +1,6 @@
 # What Makes an AI Agent Skill Popular? A Study of Agent Skill Reuse and Adoption
 
-This repository contains the replication package for the CISC 451/839 final project, **“What Makes an AI Agent Skill Popular? A Study of Agent Skill Reuse and Adoption.”**
+This repository contains the replication package for the CISC 451 final project, **“What Makes an AI Agent Skill Popular? A Study of Agent Skill Reuse and Adoption.”**
 
 The project investigates which characteristics are associated with the reuse and popularity of AI agent skills. It examines skill characteristics using GitHub data and compares two measures of popularity: cross-repository reuse on GitHub and installation counts from the skills.sh registry.
 
@@ -28,7 +28,6 @@ cisc451-skill-popularity/
 │   ├── rq2_paired_analysis.csv
 │   ├── rq2_high_similarity.csv
 │   ├── rq2_model_data.csv
-│   └── README.md
 └── README.md
 ```
 
